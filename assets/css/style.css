@@ -1,0 +1,488 @@
+/* Custom styles for Notebook App */
+
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.folder-card, .notebook-card, .page-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: 1px solid #dee2e6;
+}
+
+.folder-card:hover, .notebook-card:hover, .page-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.folder-card .card-body, .notebook-card .card-body, .page-card .card-body {
+    padding: 1.5rem;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    height: calc(100vh - 120px);
+    overflow-y: auto;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-header {
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+.sidebar-content {
+    padding: 0;
+}
+
+.notebook-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.notebook-item {
+    border-bottom: 1px solid #f1f3f4;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.notebook-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notebook-item:last-child {
+    border-bottom: none;
+}
+
+.notebook-item.active {
+    background-color: #e3f2fd;
+    border-left: 3px solid #2196f3;
+}
+
+.notebook-item.active .notebook-name {
+    color: #1976d2;
+    font-weight: 600;
+}
+
+.notebook-item-content {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notebook-info {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    transition: background-color 0.2s ease-in-out;
+    border-radius: 0.25rem;
+    padding: 0.25rem;
+}
+
+.notebook-info:hover {
+    background-color: #e9ecef;
+}
+
+.notebook-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.notebook-name {
+    font-weight: 500;
+    color: #212529;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.notebook-meta {
+    font-size: 0.875rem;
+    color: #6c757d;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.notebook-actions {
+    display: flex;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+.notebook-actions .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+.notebook-actions .dropdown-toggle {
+    padding: 0.25rem 0.5rem;
+    border: none;
+    background: transparent;
+    color: #6c757d;
+}
+
+.notebook-actions .dropdown-toggle:hover {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.notebook-actions .dropdown-menu {
+    min-width: 120px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border: 1px solid #dee2e6;
+}
+
+.notebook-actions .dropdown-item {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+}
+
+.notebook-actions .dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notebook-actions .dropdown-item.text-danger:hover {
+    background-color: #f8d7da;
+}
+
+/* Page List Styles */
+.page-list {
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+}
+
+.page-item {
+    transition: background-color 0.2s ease-in-out;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.page-item:hover {
+    background-color: #e9ecef;
+}
+
+.page-item:last-child {
+    border-bottom: none;
+}
+
+.page-item.active {
+    background-color: #e8f5e8;
+    border-left: 3px solid #28a745;
+}
+
+.page-item.active .page-title {
+    color: #155724;
+    font-weight: 600;
+}
+
+.page-item-content {
+    padding: 0.5rem 1rem 0.5rem 2.5rem;
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+}
+
+.page-title {
+    color: #495057;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+}
+
+/* Main Content Area */
+.main-content {
+    padding-left: 1rem;
+}
+
+.content-header {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 0.375rem;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.content-body {
+    background-color: #fff;
+    border-radius: 0.375rem;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.content-blocks {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content-block {
+    margin-bottom: 2rem;
+}
+
+.content-block .card {
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.content-block .card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 0.75rem 1rem;
+}
+
+.text-editor {
+    min-height: 200px;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.text-view-mode {
+    min-height: 100px;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 0.375rem;
+    line-height: 1.6;
+}
+
+/* Ensure Summernote editor displays properly */
+.text-editor {
+    min-height: 200px;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+/* Force Summernote editor to be visible when parent is shown */
+.text-editor:not([style*="display: none"]) .note-editor {
+    display: block !important;
+}
+
+/* Ensure Summernote editor is properly hidden when parent is hidden */
+.text-editor[style*="display: none"] .note-editor,
+.text-editor[style*="display:none"] .note-editor {
+    display: none !important;
+}
+
+/* Force hide all Summernote components when editor is hidden */
+.text-editor[style*="display: none"] .note-editor,
+.text-editor[style*="display: none"] .note-toolbar,
+.text-editor[style*="display: none"] .note-status-output,
+.text-editor[style*="display: none"] .note-frame,
+.text-editor[style*="display: none"] .note-resizebar,
+.text-editor[style*="display:none"] .note-editor,
+.text-editor[style*="display:none"] .note-toolbar,
+.text-editor[style*="display:none"] .note-status-output,
+.text-editor[style*="display:none"] .note-frame,
+.text-editor[style*="display:none"] .note-resizebar {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+.text-view-mode p {
+    margin-bottom: 1rem;
+}
+
+.text-view-mode p:last-child {
+    margin-bottom: 0;
+}
+
+.text-view-mode h1, .text-view-mode h2, .text-view-mode h3, 
+.text-view-mode h4, .text-view-mode h5, .text-view-mode h6 {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.text-view-mode ul, .text-view-mode ol {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+}
+
+.text-view-mode blockquote {
+    border-left: 4px solid #007bff;
+    padding-left: 1rem;
+    margin: 1rem 0;
+    font-style: italic;
+    color: #6c757d;
+}
+
+.image-block img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.375rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-block input {
+    margin-top: 0.5rem;
+}
+
+.breadcrumb {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+}
+
+.btn-group .btn {
+    margin-right: 0.25rem;
+}
+
+.btn-group .btn:last-child {
+    margin-right: 0;
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.alert {
+    border-radius: 0.375rem;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* Summernote editor customization */
+.note-editor.note-frame {
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+}
+
+.note-editor.note-frame .note-editing-area {
+    background-color: #fff;
+}
+
+.note-editor.note-frame .note-status-output {
+    height: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .sidebar {
+        height: auto;
+        max-height: 300px;
+        margin-bottom: 1rem;
+    }
+    
+    .main-content {
+        padding-left: 0;
+    }
+    
+    .notebook-item-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .notebook-actions {
+        align-self: flex-end;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+    }
+    
+    .btn-group .btn {
+        margin-right: 0;
+        margin-bottom: 0.25rem;
+    }
+    
+    .btn-group .btn:last-child {
+        margin-bottom: 0;
+    }
+    
+    .content-block .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .content-block .card-header .btn-group {
+        margin-top: 0.5rem;
+        width: 100%;
+    }
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
